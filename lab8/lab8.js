@@ -1,46 +1,30 @@
-// 1.
-function calculateArea(width, height) {
+//1.
+function getSquareArea(side) {
+  return side * side;
+}
+
+console.log(getSquareArea(4)); 
+
+//2.
+function getRectangleArea(width, height) {
   return width * height;
 }
 
-console.log(calculateArea(5, 10));
-// 2.
-function findMax(a, b) {
-  if (a > b) {
-    return a;
-  } else {
-    return b;
-  }
+
+console.log(getRectangleArea(5, 10)); 
+
+//3.
+function getTriangleArea(base, height) {
+  return 0.5 * base * height;
 }
 
 
-console.log(findMax(7, 3)); 
-console.log(findMax(10, 25)); 
+console.log(getTriangleArea(6, 4)); 
 
-// 3.
-function getStringLength(text) {
-  return text.length;
+//4.
+function getTrapezoidArea(base1, base2, height) {
+  return ((base1 + base2) / 2) * height;
 }
 
 
-console.log(getStringLength("Привіт")); 
-console.log(getStringLength("JS супер"));
-
-// 4.
-function celsiusToFahrenheit(celsius) {
-  return celsius * 1.8 + 32;
-}
-
-console.log(celsiusToFahrenheit(20));
-
-// 5.
-function isGreaterThan100(number) {
-  if (number > 100) {
-    return true;
-  } else {
-    return false;
-  }
-}
-
-console.log(isGreaterThan100(150)); 
-console.log(isGreaterThan100(50));
+console.log(getTrapezoidArea(4, 6, 5)); 
